@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es-EC">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sumak Wuili Chocolatería | Chocolate y postres de autor en Quito</title>
+  <meta name="description"
+    content="Chocolatería en el Centro Histórico de Quito. Postres de alta pastelería que parecen frutas, chocolate artesanal y pedidos por WhatsApp.">
+  <meta name="theme-color" content="#201712">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&family=Pinyon+Script&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="nav" id="nav">
+    <a href="#inicio" class="logo" data-logo>SUMAK WUILI<small>Chocolatería</small></a>
+    <nav aria-label="Principal">
+      <ul class="links" id="links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#esencia">Nuestra esencia</a></li>
+        <li><a href="#resenas">Reseñas</a></li>
+        <li><a href="#visitanos">Visítanos</a></li>
+      </ul>
+    </nav>
+    <div class="nav-r">
+      <button class="cart-btn" data-open-cart aria-label="Abrir carrito"><i class="ph-light ph-shopping-bag"></i><span
+          class="badge" id="badge">0</span></button>
+      <a class="btn" href="#pedido">Hacer pedido <i class="ph-light ph-arrow-right"></i></a>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"
+        aria-controls="menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menú">
+    <nav aria-label="Menú móvil">
+      <a href="#inicio" style="--i:0">Inicio</a>
+      <a href="#productos" style="--i:1">Productos</a>
+      <a href="#esencia" style="--i:2">Nuestra esencia</a>
+      <a href="#resenas" style="--i:3">Reseñas</a>
+      <a href="#visitanos" style="--i:4">Visítanos</a>
+    </nav>
+    <div class="menu-pie" style="--i:5">
+      <a class="btn btn-claro" href="#pedido">Hacer pedido <span class="ic"><i
+            class="ph-light ph-arrow-right"></i></span></a>
+      <a class="btn btn-wa" data-wa="Hola, Sumak Wuili. Tengo una consulta." href="#"><i
+          class="ph-light ph-whatsapp-logo" style="font-size:1.4rem"></i> Escribir por WhatsApp</a>
+      <p>Benalcázar y Sucre, Quito</p>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-photo">
+        <div class="ph" id="heroPh"><img data-foto="hero" alt="Trozos de chocolate oscuro sobre madera negra"
+            fetchpriority="high"></div>
+      </div>
+      <div class="hero-body">
+        <div class="wrap">
+          <div class="hero-copy">
+            <div class="eyebrow in" style="--d:.15s">Cacao de Ecuador</div>
+            <h1>
+              <span class="l1 in" style="--d:.3s">El arte del chocolate</span>
+              <span class="l2 in" style="--d:.5s">convertido en una experiencia.</span>
+            </h1>
+            <p class="in" style="--d:.68s">Sabores únicos, postres extraordinarios y creaciones hechas para sorprender.
+            </p>
+            <div class="hero-cta in" style="--d:.82s">
+              <a class="btn btn-claro" href="#productos">Explorar productos <span class="ic"><i
+                    class="ph-light ph-arrow-right"></i></span></a>
+              <a class="btn btn-linea" data-wa="Hola, Sumak Wuili. Quiero hacer un pedido." href="#">Pedir por
+                WhatsApp</a>
+            </div>
+            <div class="hero-note in" style="--d:.96s"><i class="ph-light ph-moped"></i><span>Pedidos a domicilio en
+                Quito por WhatsApp</span></div>
+          </div>
+        </div>
+        <div class="feature-tag in" style="--d:1.2s">
+          <span class="dot"></span><span class="line"></span>
+          <div><em>Sello de la casa</em><span>Postres que<br>parecen frutas</span></div>
+        </div>
+      </div>
+      <div class="pillars in" style="--d:1.05s">
+        <ul>
+          <li>
+            <div><span class="n">(01)</span>
+              <h3>Alta pastelería</h3>
+              <p>Creaciones que parecen frutas reales.</p>
+            </div><i class="ph-light ph-orange"></i>
+          </li>
+          <li>
+            <div><span class="n">(02)</span>
+              <h3>Sabores que sorprenden</h3>
+              <p>Combinaciones creativas en cada bocado.</p>
+            </div><i class="ph-light ph-sparkle"></i>
+          </li>
+          <li>
+            <div><span class="n">(03)</span>
+              <h3>Atención personalizada</h3>
+              <p>Te ayudamos a elegir tu antojo.</p>
+            </div><i class="ph-light ph-hand-heart"></i>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" id="productos">
+      <div class="wrap">
+        <div class="intro">
+          <div class="ph" data-reveal><img data-foto="coleccion" alt="Caja de bombones surtidos" loading="lazy"></div>
+          <div data-reveal>
+            <div class="eyebrow">Colección de la casa</div>
+            <h2>Elige lo que se te antoja hoy</h2>
+            <p class="lead">Suma tus favoritos al carrito y envía el pedido completo por WhatsApp. Sin registros ni
+              pagos en línea.</p>
+          </div>
+        </div>
+        <div class="grid" id="grid"></div>
+        <p class="aviso" id="aviso"></p>
+      </div>
+    </section>
+
+    <section class="sec esencia" id="esencia">
+      <div class="wrap cols">
+        <div class="collage">
+          <div class="ph a" data-reveal><img data-foto="esencia1" alt="Chef sosteniendo mazorcas de cacao"
+              loading="lazy"></div>
+          <div class="ph b" data-reveal><img data-foto="esencia2" alt="Mazorcas de cacao maduras" loading="lazy"></div>
+        </div>
+        <div>
+          <h2 data-reveal>El origen del verdadero chocolate</h2>
+          <p class="lead" data-reveal>En pleno Centro Histórico de Quito transformamos el cacao en creaciones
+            gastronómicas. Cuidamos la forma tanto como el sabor, para que cada postre se disfrute primero con los ojos.
+          </p>
+          <p class="frase" data-reveal>Cada creación tiene algo especial que descubrir.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="favoritos">
+      <div class="wrap">
+        <div class="gal-head" data-reveal>
+          <h2>Nuestros favoritos,<br>de cerca</h2>
+          <a class="btn btn-bronce" href="#productos">Quiero probarlos <span class="ic"><i
+                class="ph-light ph-arrow-up"></i></span></a>
+        </div>
+        <div class="gal">
+          <figure class="ph g1" data-reveal>
+            <div class="mov"><img data-foto="g1" alt="Piezas de chocolate apiladas" loading="lazy"></div>
+            <figcaption>Texturas que se sienten</figcaption>
+          </figure>
+          <figure class="ph g2" data-reveal>
+            <div class="mov"><img data-foto="g2" alt="Chocolate oscuro sobre tela" loading="lazy"></div>
+            <figcaption>Intensidad del cacao</figcaption>
+          </figure>
+          <figure class="ph g3" data-reveal>
+            <div class="mov"><img data-foto="g3" alt="Bandeja de bombones" loading="lazy"></div>
+            <figcaption>Para compartir</figcaption>
+          </figure>
+          <figure class="ph g4" data-reveal>
+            <div class="mov"><img data-foto="g4" alt="Taza de chocolate caliente" loading="lazy"></div>
+            <figcaption>Calor en taza</figcaption>
+          </figure>
+          <figure class="ph g5" data-reveal>
+            <div class="mov"><img data-foto="g5" alt="Frutos de cacao" loading="lazy"></div>
+            <figcaption>Todo empieza en la mazorca</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec resenas" id="resenas">
+      <div class="wrap res-cols">
+        <div data-reveal>
+          <div class="eyebrow">Opiniones en Google</div>
+          <div class="nota" id="nota">4.9</div>
+          <div class="stars" aria-label="4.9 de 5 estrellas">★★★★★</div>
+          <p class="lead">Calificación pública basada en 20 reseñas.</p>
+          <p style="margin-top:22px"><a class="btn btn-borde" data-maps target="_blank" rel="noopener" href="#">Ver en
+              Google Maps</a></p>
+        </div>
+        <div>
+          <div class="slider" data-reveal role="region" aria-roledescription="carrusel"
+            aria-label="Opiniones de clientes">
+            <div class="pista" id="opiniones"></div>
+            <div class="ctrls">
+              <div class="puntos" id="puntos"></div>
+              <div class="flechas">
+                <button type="button" id="pausa" aria-label="Pausar el carrusel"><i
+                    class="ph-light ph-pause"></i></button>
+                <button type="button" id="ant" aria-label="Opinión anterior"><i
+                    class="ph-light ph-arrow-left"></i></button>
+                <button type="button" id="sig" aria-label="Opinión siguiente"><i
+                    class="ph-light ph-arrow-right"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec ubic" id="visitanos">
+      <div class="wrap cols">
+        <div data-reveal>
+          <h2>Visítanos en el Centro Histórico</h2>
+          <ul class="datos">
+            <li><i class="ph-light ph-map-pin"></i>
+              <div><b>Dirección</b>Benalcázar y Sucre, Quito, Ecuador</div>
+            </li>
+            <li><i class="ph-light ph-clock"></i>
+              <div><b>Horario de atención</b><span data-horario></span></div>
+            </li>
+            <li><i class="ph-light ph-phone"></i>
+              <div><b>Teléfono y WhatsApp</b><a href="tel:+593984797821">+593 98 479 7821</a></div>
+            </li>
+          </ul>
+          <div class="acciones">
+            <a class="btn btn-bronce" data-maps target="_blank" rel="noopener" href="#">Cómo llegar <span class="ic"><i
+                  class="ph-light ph-navigation-arrow"></i></span></a>
+            <a class="btn btn-borde" data-wa="Hola, Sumak Wuili. Quiero visitarlos, ¿me confirman el horario?"
+              href="#">Consultar por WhatsApp</a>
+          </div>
+        </div>
+        <div class="mapa" data-reveal><iframe title="Mapa de Sumak Wuili Chocolatería" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Sumak+Wuili+Chocolateria,+Benalcazar+y+Sucre,+Quito&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="preguntas">
+      <div class="faq">
+        <h2 data-reveal>Preguntas frecuentes</h2>
+        <details data-reveal>
+          <summary>¿Qué productos tienen disponibles?<i class="ph-light ph-plus"></i></summary>
+          <p>Postres de chocolate, creaciones hiperrealistas, chocolate artesanal y bebidas. La disponibilidad cambia
+            según el día, así que la confirmamos al recibir tu pedido.</p>
+        </details>
+        <details data-reveal>
+          <summary>¿Realizan entregas a domicilio?<i class="ph-light ph-plus"></i></summary>
+          <p>Envíanos tu sector por WhatsApp y te confirmamos si llegamos hasta tu dirección.</p>
+        </details>
+        <details data-reveal>
+          <summary>¿Cuánto cuesta el envío?<i class="ph-light ph-plus"></i></summary>
+          <p>Depende del sector. Te confirmamos el valor antes de preparar el pedido.</p>
+        </details>
+        <details data-reveal>
+          <summary>¿Cómo puedo realizar un pedido?<i class="ph-light ph-plus"></i></summary>
+          <p>Agrega productos al carrito, completa tus datos de entrega y pulsa el botón de confirmar. Se abrirá
+            WhatsApp con el mensaje listo para enviar.</p>
+        </details>
+        <details data-reveal>
+          <summary>¿Cuáles son los métodos de pago?<i class="ph-light ph-plus"></i></summary>
+          <p>No se cobra nada en esta página. Coordinamos la forma de pago contigo por WhatsApp.</p>
+        </details>
+        <details data-reveal>
+          <summary>¿Puedo encargar pedidos especiales?<i class="ph-light ph-plus"></i></summary>
+          <p>Escríbenos con la fecha, la cantidad y la idea que tienes, y revisamos contigo las opciones.</p>
+        </details>
+        <details data-reveal>
+          <summary>¿Dónde están ubicados?<i class="ph-light ph-plus"></i></summary>
+          <p>En Benalcázar y Sucre, Centro Histórico de Quito.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="sec pedido" id="pedido">
+      <div class="wrap">
+        <h2 data-reveal>Tu pedido, directo a WhatsApp</h2>
+        <p class="lead" data-reveal>Completa los datos de entrega. Revisas el mensaje en WhatsApp antes de enviarlo.</p>
+        <div class="ped-cols">
+          <form class="panel" id="form" novalidate>
+            <div class="campos">
+              <div class="campo"><label for="nombre">Nombre completo</label><input id="nombre" autocomplete="name"
+                  required><span class="err"></span></div>
+              <div class="campo"><label for="telefono">Número de teléfono</label><input id="telefono" type="tel"
+                  inputmode="tel" autocomplete="tel" required><span class="err"></span></div>
+              <div class="campo full"><label for="direccion">Dirección de entrega</label><input id="direccion"
+                  autocomplete="street-address" required><span class="err"></span></div>
+              <div class="campo"><label for="sector">Sector o barrio</label><input id="sector" required><span
+                  class="err"></span></div>
+              <div class="campo"><label for="referencia">Referencia del domicilio</label><input id="referencia"><span
+                  class="err"></span></div>
+              <div class="campo full"><label for="notas">Indicaciones adicionales</label><textarea id="notas"
+                  rows="3"></textarea></div>
+            </div>
+            <div class="form-foot">
+              <button class="btn btn-wa" type="submit"><i class="ph-light ph-whatsapp-logo"
+                  style="font-size:1.4rem"></i> Confirmar pedido por WhatsApp</button>
+              <p class="form-msg" id="formMsg" role="alert"></p>
+            </div>
+          </form>
+          <aside class="panel resumen" aria-live="polite">
+            <h3>Resumen</h3>
+            <div id="resumen"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="wrap">
+      <div class="pie-cols">
+        <div>
+          <a href="#inicio" class="logo" data-logo>SUMAK WUILI<small>Chocolatería</small></a>
+          <p style="max-width:36ch">Chocolatería artesanal en Quito. Postres de autor y sabores que se descubren con los
+            cinco sentidos.</p>
+          <div class="redes" id="redes"></div>
+        </div>
+        <div>
+          <h4>Explorar</h4>
+          <ul>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#esencia">Nuestra esencia</a></li>
+            <li><a href="#resenas">Reseñas</a></li>
+            <li><a href="#preguntas">Preguntas frecuentes</a></li>
+            <li><a href="#pedido">Hacer pedido</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul>
+            <li><a data-wa="Hola, Sumak Wuili." href="#">WhatsApp: +593 98 479 7821</a></li>
+            <li><a href="tel:+593984797821">Llamar al local</a></li>
+            <li>Benalcázar y Sucre, Quito</li>
+            <li data-horario></li>
+            <li><a data-maps target="_blank" rel="noopener" href="#">Ver en Google Maps</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="legal">© <span id="anio"></span> Sumak Wuili Chocolatería. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <div class="velo" data-close-cart></div>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-label="Carrito de compras">
+    <div class="dr-head">
+      <h3>Tu carrito</h3><button data-close-cart aria-label="Cerrar carrito"><i class="ph-light ph-x"></i></button>
+    </div>
+    <div class="dr-body" id="items"></div>
+    <div class="dr-foot" id="drFoot">
+      <div class="linea"><span>Subtotal</span><span id="drSub"></span></div>
+      <div class="linea" style="font-weight:400;font-size:.8rem"><span>Envío</span><span>Por confirmar</span></div>
+      <button class="btn btn-bronce" id="continuar">Continuar con mi pedido <span class="ic"><i
+            class="ph-light ph-arrow-right"></i></span></button>
+      <button type="button" class="vaciar" id="vaciar"><i class="ph-light ph-trash"></i><span>Vaciar
+          carrito</span></button>
+    </div>
+  </aside>
+  <a class="wa" data-wa="Hola, Sumak Wuili. Tengo una consulta." href="#" aria-label="Escribir por WhatsApp"><i
+      class="ph-light ph-whatsapp-logo"></i></a>
+  <div class="toast" role="status" id="toast"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+</body>
+
+</html>
